@@ -1,0 +1,9 @@
+{
+  "acq_time": {
+    "Description": "Start of the recording on the shifted date 1900-01-01; the clock time is the time from the start of the pre-task rest (00:00:00), so recordings keep their offsets from each other"
+  },
+  "start_offset_s": {
+    "Description": "Time of the first sample after the start of the pre-task rest (t = 0)",
+    "Units": "s"
+  }
+}

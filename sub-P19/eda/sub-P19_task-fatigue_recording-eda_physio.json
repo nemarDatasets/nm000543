@@ -1,0 +1,23 @@
+{
+  "SamplingFrequency": 512.0,
+  "StartTime": 0.0004,
+  "Columns": [
+    "skin_conductance",
+    "skin_resistance",
+    "gsr_range"
+  ],
+  "Manufacturer": "Shimmer Research",
+  "SoftwareVersions": "Consensys (calibrated CSV export)",
+  "ManufacturersModelName": "Shimmer3 GSR+ unit",
+  "TaskName": "fatigue",
+  "skin_conductance": {
+    "Units": "uS"
+  },
+  "skin_resistance": {
+    "Units": "kOhm"
+  },
+  "gsr_range": {
+    "Description": "Shimmer GSR+ measurement range setting in use (0 to 3, auto-ranging)"
+  },
+  "Description": "Skin conductance from two electrodes on the right foot. Samples missing from the card are n/a."
+}

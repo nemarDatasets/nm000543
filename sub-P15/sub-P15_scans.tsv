@@ -1,0 +1,8 @@
+filename	acq_time	start_offset_s
+eeg/sub-P15_task-fatigue_eeg.vhdr	n/a	0.004
+nirs/sub-P15_task-fatigue_nirs.snirf	n/a	0.006
+motion/sub-P15_task-fatigue_tracksys-head_motion.tsv	n/a	0
+motion/sub-P15_task-fatigue_tracksys-foot_motion.tsv	n/a	0.001
+motion/sub-P15_task-fatigue_tracksys-shoulder_motion.tsv	n/a	0
+emg/sub-P15_task-fatigue_emg.bdf	n/a	0
+motion/sub-P15_task-fatigue_tracksys-ankle_motion.tsv	n/a	0

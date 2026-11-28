@@ -1,0 +1,125 @@
+{
+  "tired_pre": {
+    "Description": "VAS-F item 'tired', 0 to 100 (before the task)"
+  },
+  "sleepy_pre": {
+    "Description": "VAS-F item 'sleepy', 0 to 100 (before the task)"
+  },
+  "drowsy_pre": {
+    "Description": "VAS-F item 'drowsy', 0 to 100 (before the task)"
+  },
+  "fatigued_pre": {
+    "Description": "VAS-F item 'fatigued', 0 to 100 (before the task)"
+  },
+  "worn_out_pre": {
+    "Description": "VAS-F item 'worn_out', 0 to 100 (before the task)"
+  },
+  "energetic_pre": {
+    "Description": "VAS-F item 'energetic', 0 to 100 (before the task)"
+  },
+  "active_pre": {
+    "Description": "VAS-F item 'active', 0 to 100 (before the task)"
+  },
+  "vigorous_pre": {
+    "Description": "VAS-F item 'vigorous', 0 to 100 (before the task)"
+  },
+  "efficient_pre": {
+    "Description": "VAS-F item 'efficient', 0 to 100 (before the task)"
+  },
+  "lively_pre": {
+    "Description": "VAS-F item 'lively', 0 to 100 (before the task)"
+  },
+  "bushed_pre": {
+    "Description": "VAS-F item 'bushed', 0 to 100 (before the task)"
+  },
+  "exhausted_pre": {
+    "Description": "VAS-F item 'exhausted', 0 to 100 (before the task)"
+  },
+  "eyes_open_effort_pre": {
+    "Description": "VAS-F item 'eyes_open_effort', 0 to 100 (before the task)"
+  },
+  "moving_body_effort_pre": {
+    "Description": "VAS-F item 'moving_body_effort', 0 to 100 (before the task)"
+  },
+  "concentrating_effort_pre": {
+    "Description": "VAS-F item 'concentrating_effort', 0 to 100 (before the task)"
+  },
+  "conversation_effort_pre": {
+    "Description": "VAS-F item 'conversation_effort', 0 to 100 (before the task)"
+  },
+  "desire_close_eyes_pre": {
+    "Description": "VAS-F item 'desire_close_eyes', 0 to 100 (before the task)"
+  },
+  "desire_lie_down_pre": {
+    "Description": "VAS-F item 'desire_lie_down', 0 to 100 (before the task)"
+  },
+  "fatigue_mean_pre": {
+    "Description": "Fatigue subscale mean (derived) (before the task)"
+  },
+  "energy_mean_pre": {
+    "Description": "Energy subscale mean (derived) (before the task)"
+  },
+  "tired_post": {
+    "Description": "VAS-F item 'tired', 0 to 100 (after the task)"
+  },
+  "sleepy_post": {
+    "Description": "VAS-F item 'sleepy', 0 to 100 (after the task)"
+  },
+  "drowsy_post": {
+    "Description": "VAS-F item 'drowsy', 0 to 100 (after the task)"
+  },
+  "fatigued_post": {
+    "Description": "VAS-F item 'fatigued', 0 to 100 (after the task)"
+  },
+  "worn_out_post": {
+    "Description": "VAS-F item 'worn_out', 0 to 100 (after the task)"
+  },
+  "energetic_post": {
+    "Description": "VAS-F item 'energetic', 0 to 100 (after the task)"
+  },
+  "active_post": {
+    "Description": "VAS-F item 'active', 0 to 100 (after the task)"
+  },
+  "vigorous_post": {
+    "Description": "VAS-F item 'vigorous', 0 to 100 (after the task)"
+  },
+  "efficient_post": {
+    "Description": "VAS-F item 'efficient', 0 to 100 (after the task)"
+  },
+  "lively_post": {
+    "Description": "VAS-F item 'lively', 0 to 100 (after the task)"
+  },
+  "bushed_post": {
+    "Description": "VAS-F item 'bushed', 0 to 100 (after the task)"
+  },
+  "exhausted_post": {
+    "Description": "VAS-F item 'exhausted', 0 to 100 (after the task)"
+  },
+  "eyes_open_effort_post": {
+    "Description": "VAS-F item 'eyes_open_effort', 0 to 100 (after the task)"
+  },
+  "moving_body_effort_post": {
+    "Description": "VAS-F item 'moving_body_effort', 0 to 100 (after the task)"
+  },
+  "concentrating_effort_post": {
+    "Description": "VAS-F item 'concentrating_effort', 0 to 100 (after the task)"
+  },
+  "conversation_effort_post": {
+    "Description": "VAS-F item 'conversation_effort', 0 to 100 (after the task)"
+  },
+  "desire_close_eyes_post": {
+    "Description": "VAS-F item 'desire_close_eyes', 0 to 100 (after the task)"
+  },
+  "desire_lie_down_post": {
+    "Description": "VAS-F item 'desire_lie_down', 0 to 100 (after the task)"
+  },
+  "fatigue_mean_post": {
+    "Description": "Fatigue subscale mean (derived) (after the task)"
+  },
+  "energy_mean_post": {
+    "Description": "Energy subscale mean (derived) (after the task)"
+  },
+  "MeasurementToolMetadata": {
+    "Description": "Visual Analogue Scale for Fatigue, 18 items"
+  }
+}

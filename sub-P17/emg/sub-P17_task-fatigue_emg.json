@@ -1,0 +1,17 @@
+{
+  "TaskName": "fatigue",
+  "Manufacturer": "Shimmer Research",
+  "SoftwareVersions": "Consensys (calibrated CSV export)",
+  "ManufacturersModelName": "Shimmer3 EMG unit",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 50,
+  "EMGChannelCount": 2,
+  "RecordingType": "continuous",
+  "RecordingDuration": 3482.965,
+  "EMGReference": "Shimmer3 EMG unit reference electrode",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Surface electrodes on the right shoulder",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Description": "The two raw 24-bit channels as exported by Consensys, not filtered. The BDF header date is 1985-01-01, a placeholder, because EDF and BDF cannot hold earlier dates. The unit's memory card drops single samples (about 1 to 4 % of samples); because BDF cannot hold missing values, runs of up to 2 missing samples were filled by linear interpolation, and longer gaps are zeros, marked BAD_gap."
+}

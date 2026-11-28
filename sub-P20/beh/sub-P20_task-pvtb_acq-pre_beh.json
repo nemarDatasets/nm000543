@@ -1,0 +1,25 @@
+{
+  "TaskName": "pvtb",
+  "TaskDescription": "Brief psychomotor vigilance test (PVT-B), 3 min",
+  "trial_num": {
+    "Description": "Trial number"
+  },
+  "isi_ms": {
+    "Description": "Interval before the stimulus",
+    "Units": "ms"
+  },
+  "rt_ms": {
+    "Description": "Reaction time of the first key press",
+    "Units": "ms"
+  },
+  "outcome": {
+    "Description": "Outcome as scored by the study application",
+    "Levels": {
+      "response": "response within the lapse threshold",
+      "lapse": "response slower than the lapse threshold",
+      "false_start": "key press before the stimulus",
+      "no_response": "no key press",
+      "extra_press": "a further key press on the same stimulus; not part of the scored outcomes"
+    }
+  }
+}

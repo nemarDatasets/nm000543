@@ -1,0 +1,19 @@
+{
+  "TaskName": "fatigue",
+  "Manufacturer": "Shimmer Research",
+  "SoftwareVersions": "Consensys (calibrated CSV export)",
+  "ManufacturersModelName": "Shimmer3 EMG unit",
+  "TrackingSystemName": "Shimmer3 EMG unit",
+  "SamplingFrequency": 512.0,
+  "SamplingFrequencyEffective": 512.0,
+  "RecordingDuration": 2843.42,
+  "RecordingType": "continuous",
+  "ACCELChannelCount": 6,
+  "ORNTChannelCount": 4,
+  "GYROChannelCount": 3,
+  "MAGNChannelCount": 3,
+  "MISCChannelCount": 2,
+  "MotionChannelCount": 18,
+  "TrackedPointsCount": 1,
+  "Description": "On-board sensors, logged to the unit's memory card at 512 Hz and exported as calibrated values. Accel_LN is the low-noise and Accel_WR the wide-range accelerometer; the quaternion, where exported, is Consensys's 9-degree-of-freedom Madgwick estimate. Samples missing from the card are n/a."
+}

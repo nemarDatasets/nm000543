@@ -1,0 +1,24 @@
+{
+  "TaskName": "tloaddback",
+  "block": {
+    "Description": "TloadDback block number"
+  },
+  "performance": {
+    "Description": "Block performance as computed by the task (proportion)"
+  },
+  "correct_answer": {
+    "Description": "Letter task: proportion of matches that were answered (hits)"
+  },
+  "correct_omission": {
+    "Description": "Letter task: proportion of non-matches that were correctly not answered"
+  },
+  "omission": {
+    "Description": "Letter task: 1 - correct_answer"
+  },
+  "false_alarms": {
+    "Description": "Letter task: 1 - correct_omission"
+  },
+  "correct_answer_num": {
+    "Description": "Digit task: proportion of correct parity answers"
+  }
+}

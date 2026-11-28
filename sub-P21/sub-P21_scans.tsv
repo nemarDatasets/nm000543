@@ -1,0 +1,7 @@
+filename	acq_time	start_offset_s
+eeg/sub-P21_task-fatigue_eeg.vhdr	n/a	0.006
+nirs/sub-P21_task-fatigue_nirs.snirf	n/a	0.003
+motion/sub-P21_task-fatigue_tracksys-head_motion.tsv	n/a	0
+motion/sub-P21_task-fatigue_tracksys-shoulder_motion.tsv	n/a	0.001
+emg/sub-P21_task-fatigue_emg.bdf	n/a	0.001
+motion/sub-P21_task-fatigue_tracksys-ankle_motion.tsv	n/a	0.001

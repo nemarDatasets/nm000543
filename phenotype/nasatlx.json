@@ -1,0 +1,47 @@
+{
+  "mental_demand": {
+    "Description": "Subscale mental_demand, 0 to 100"
+  },
+  "physical_demand": {
+    "Description": "Subscale physical_demand, 0 to 100"
+  },
+  "temporal_demand": {
+    "Description": "Subscale temporal_demand, 0 to 100"
+  },
+  "performance": {
+    "Description": "Subscale performance, 0 to 100"
+  },
+  "effort": {
+    "Description": "Subscale effort, 0 to 100"
+  },
+  "frustration": {
+    "Description": "Subscale frustration, 0 to 100"
+  },
+  "weight_mental_demand": {
+    "Description": "Pairwise weight for mental_demand, 0 to 5"
+  },
+  "weight_physical_demand": {
+    "Description": "Pairwise weight for physical_demand, 0 to 5"
+  },
+  "weight_temporal_demand": {
+    "Description": "Pairwise weight for temporal_demand, 0 to 5"
+  },
+  "weight_performance": {
+    "Description": "Pairwise weight for performance, 0 to 5"
+  },
+  "weight_effort": {
+    "Description": "Pairwise weight for effort, 0 to 5"
+  },
+  "weight_frustration": {
+    "Description": "Pairwise weight for frustration, 0 to 5"
+  },
+  "raw_tlx": {
+    "Description": "Raw TLX, mean of the six subscales (derived)"
+  },
+  "weighted_tlx": {
+    "Description": "Weighted TLX (derived)"
+  },
+  "MeasurementToolMetadata": {
+    "Description": "NASA Task Load Index, given once, after the task"
+  }
+}

@@ -1,0 +1,9 @@
+name	type	units	description	status
+TP9	EEG	uV	headband EEG	good
+AF7	EEG	uV	headband EEG	good
+AF8	EEG	uV	headband EEG	good
+TP10	EEG	uV	headband EEG	good
+AUX_1	MISC	uV	headband auxiliary input	good
+AUX_2	MISC	uV	headband auxiliary input	good
+AUX_3	MISC	uV	headband auxiliary input	good
+AUX_4	MISC	uV	headband auxiliary input	good

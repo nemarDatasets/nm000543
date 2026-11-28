@@ -1,0 +1,15 @@
+name	component	type	tracked_point	units
+accel_ln_x	x	ACCEL	ankle	m/s^2
+accel_ln_y	y	ACCEL	ankle	m/s^2
+accel_ln_z	z	ACCEL	ankle	m/s^2
+accel_wr_x	x	ACCEL	ankle	m/s^2
+accel_wr_y	y	ACCEL	ankle	m/s^2
+accel_wr_z	z	ACCEL	ankle	m/s^2
+gyro_x	x	GYRO	ankle	deg/s
+gyro_y	y	GYRO	ankle	deg/s
+gyro_z	z	GYRO	ankle	deg/s
+magn_x	x	MAGN	ankle	a.u.
+magn_y	y	MAGN	ankle	a.u.
+magn_z	z	MAGN	ankle	a.u.
+pressure	n/a	MISC	ankle	kPa
+temperature	n/a	MISC	ankle	degC

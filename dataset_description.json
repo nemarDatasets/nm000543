@@ -1,0 +1,29 @@
+{
+  "Name": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Ryan Manchester"
+  ],
+  "HowToAcknowledge": "Cite the dataset and the thesis, and give the version used. Manchester, R. (2026). TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset (Version 1.0.0) [Data set]. Kaggle. https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset. Manchester, R. (2026). Measuring Cognitive Fatigue with Multimodal Wearables [Master's thesis, University of Waikato]. Do not attempt to identify any participant.",
+  "GeneratedBy": [
+    {
+      "Name": "dataset_build",
+      "Description": "Scripts that convert the device exports"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was reviewed by the Human Research Ethics Committee of the University of Waikato (application HREC_#103). Participants gave informed consent, and the data are anonymised. (README.md)"
+  ],
+  "ReferencesAndLinks": [
+    "https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset",
+      "DOI": "doi:10.34740/kaggle/ds/12882200"
+    }
+  ]
+}

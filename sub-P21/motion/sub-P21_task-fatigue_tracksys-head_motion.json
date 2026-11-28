@@ -1,0 +1,16 @@
+{
+  "TaskName": "fatigue",
+  "Manufacturer": "InteraXon",
+  "ManufacturersModelName": "Muse S Athena",
+  "SoftwareVersions": "Mind Monitor (CSV export)",
+  "TrackingSystemName": "Muse S Athena headband",
+  "SamplingFrequency": 17.333333,
+  "SamplingFrequencyEffective": 17.333333,
+  "RecordingDuration": 3105.0,
+  "RecordingType": "continuous",
+  "ACCELChannelCount": 3,
+  "GYROChannelCount": 3,
+  "MotionChannelCount": 6,
+  "TrackedPointsCount": 1,
+  "Description": "The export repeats each value until a new one arrives; only the rows where a value changes were used, about 17 per second, one third of the 52 Hz in the Mind Monitor documentation. They were placed on a uniform 17.3333 Hz grid by linear interpolation; no new value for more than 0.5 s is n/a."
+}

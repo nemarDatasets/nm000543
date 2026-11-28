@@ -1,0 +1,9 @@
+name	type	source	detector	wavelength_nominal	units	description	status
+S1_D1 730	NIRSCWAMPLITUDE	S1	D1	730	uA	left_outer	good
+S1_D1 850	NIRSCWAMPLITUDE	S1	D1	850	uA	left_outer	good
+S2_D1 730	NIRSCWAMPLITUDE	S2	D1	730	uA	left_inner	good
+S2_D1 850	NIRSCWAMPLITUDE	S2	D1	850	uA	left_inner	good
+S2_D2 730	NIRSCWAMPLITUDE	S2	D2	730	uA	right_inner	good
+S2_D2 850	NIRSCWAMPLITUDE	S2	D2	850	uA	right_inner	good
+S3_D2 730	NIRSCWAMPLITUDE	S3	D2	730	uA	right_outer	good
+S3_D2 850	NIRSCWAMPLITUDE	S3	D2	850	uA	right_outer	good

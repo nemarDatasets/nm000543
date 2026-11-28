@@ -1,0 +1,17 @@
+{
+  "sss_score_pre": {
+    "Description": "Stanford Sleepiness Scale score, 1 to 7 (before the task)"
+  },
+  "sss_label_pre": {
+    "Description": "Descriptor chosen (before the task)"
+  },
+  "sss_score_post": {
+    "Description": "Stanford Sleepiness Scale score, 1 to 7 (after the task)"
+  },
+  "sss_label_post": {
+    "Description": "Descriptor chosen (after the task)"
+  },
+  "MeasurementToolMetadata": {
+    "Description": "Stanford Sleepiness Scale"
+  }
+}

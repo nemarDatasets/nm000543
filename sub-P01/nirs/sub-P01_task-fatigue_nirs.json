@@ -1,0 +1,19 @@
+{
+  "TaskName": "fatigue",
+  "Manufacturer": "InteraXon",
+  "ManufacturersModelName": "Muse S Athena",
+  "SoftwareVersions": "Mind Monitor (CSV export)",
+  "SamplingFrequency": 21.453691,
+  "PowerLineFrequency": 50,
+  "NIRSChannelCount": 8,
+  "NIRSSourceOptodeCount": 3,
+  "NIRSDetectorOptodeCount": 2,
+  "ACCELChannelCount": 0,
+  "RecordingType": "continuous",
+  "RecordingDuration": 3187.144,
+  "CapManufacturer": "InteraXon",
+  "CapManufacturersModelName": "Muse S Athena",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "Description": "The export repeats each optical value until a new one arrives; only the rows where a value changes were used, about 21 per second, one third of the 64 Hz in the Mind Monitor documentation. Every new value is kept, unchanged and in its original order, at the rate measured for this recording; no new value for more than 0.1 s is n/a (NaN). Samples that exactly repeat one of the previous 500 were dropped, because the export can replay a stretch of samples. Red (660 nm) and ambient light at the same four positions are the aux series in the SNIRF file. The optode positions are approximate (see _coordsystem.json)."
+}

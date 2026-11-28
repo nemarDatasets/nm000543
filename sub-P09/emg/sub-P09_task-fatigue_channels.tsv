@@ -1,0 +1,3 @@
+name	type	units	description	status
+EMG1	EMG	mV	surface EMG, right shoulder	good
+EMG2	EMG	mV	surface EMG, right shoulder	good

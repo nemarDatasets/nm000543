@@ -1,0 +1,7 @@
+name	component	type	tracked_point	units
+accel_x	x	ACCEL	head	g
+accel_y	y	ACCEL	head	g
+accel_z	z	ACCEL	head	g
+gyro_x	x	GYRO	head	deg/s
+gyro_y	y	GYRO	head	deg/s
+gyro_z	z	GYRO	head	deg/s

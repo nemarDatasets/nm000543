@@ -1,0 +1,30 @@
+{
+  "TaskName": "tloaddback",
+  "block": {
+    "Description": "TloadDback block number"
+  },
+  "letter_presented": {
+    "Description": "Letter shown"
+  },
+  "digit_presented": {
+    "Description": "Digit shown"
+  },
+  "letter_correct": {
+    "Description": "1 if the letter response (press or no press) was correct"
+  },
+  "digit_correct": {
+    "Description": "1 if the digit parity answer was correct"
+  },
+  "letter_match": {
+    "Description": "1 if the letter matched the one before (a press was expected)"
+  },
+  "letter_pressed": {
+    "Description": "1 if the participant pressed for the letter"
+  },
+  "rt_letter": {
+    "Description": "Letter reaction time divided by the stimulus display time; 1 when there was no press"
+  },
+  "rt_digit": {
+    "Description": "Digit reaction time divided by the stimulus display time; 1 when there was no answer"
+  }
+}

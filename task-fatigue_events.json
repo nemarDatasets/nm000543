@@ -1,0 +1,37 @@
+{
+  "onset": {
+    "Description": "Start of the phase, in seconds from the start of the pre-task rest (t = 0)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the phase; n/a where only a completion time was recorded",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Protocol phase",
+    "Levels": {
+      "rest_pre": "Pre-task rest, eyes closed, 5 min",
+      "vasf_pre": "Visual Analogue Scale for Fatigue, before the task",
+      "sss_pre": "Stanford Sleepiness Scale, before the task",
+      "pvtb_pre": "PVT-B, before the task",
+      "tloaddback": "TloadDback fatigue-induction task, including breaks between blocks",
+      "rest_post": "Post-task rest, eyes closed, 5 min",
+      "vasf_post": "VAS-F, after the task",
+      "sss_post": "SSS, after the task",
+      "nasatlx": "NASA-TLX, after the task",
+      "pvtb_post": "PVT-B, after the task",
+      "blink": "Blink detected by the headband (Mind Monitor), duration 0",
+      "jaw_clench": "Jaw clench detected by the headband (Mind Monitor), duration 0"
+    }
+  },
+  "timing": {
+    "Description": "Where the onset comes from",
+    "Levels": {
+      "rest marker": "rest-period marker saved by the study application (corrected where the session notes required it)",
+      "completion time": "time the questionnaire was submitted; the onset is the completion, the duration is n/a",
+      "task log": "start and end time saved by TloadDback",
+      "estimated": "the PVT-B files hold no clock time: onset is the completion of the questionnaire before it, duration is the sum of the intervals and reaction times",
+      "headband detection": "the headband's own detection, placed on the EEG sample written just before it in the export; the same markers are in the EEG .vmrk file"
+    }
+  }
+}

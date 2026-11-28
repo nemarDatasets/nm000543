@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "One-dimensional positions along the inside of the forehead pad: x in mm from the centre window, negative towards the participant's left; y and z are 0. Not head coordinates. Read from photographs of the headband against a ruler (about 1 to 2 mm uncertainty). The three square windows are taken as emitters and the two round windows as detectors, from the FCC internal photographs; the manufacturer does not publish the geometry. Inner pairs are about 6.5 mm apart, outer pairs about 20 mm."
+}

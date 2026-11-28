@@ -1,0 +1,30 @@
+{
+  "participant_id": {
+    "Description": "Study code"
+  },
+  "age": {
+    "Description": "Age at the session, as entered at the start of the session",
+    "Units": "years"
+  },
+  "gender": {
+    "Description": "Gender as entered at the start of the session; the form offered the two options 'Men' and 'Women'",
+    "Levels": {
+      "man": "man",
+      "woman": "woman"
+    }
+  },
+  "session_time": {
+    "Description": "Whether the pre-task rest started before or after noon",
+    "Levels": {
+      "morning": "before 12:00",
+      "afternoon": "12:00 or later"
+    }
+  },
+  "pretest_hcl": {
+    "Description": "TloadDback stimulus display time set by the pretest",
+    "Units": "s"
+  },
+  "sensors": {
+    "Description": "Data folders present for this participant"
+  }
+}

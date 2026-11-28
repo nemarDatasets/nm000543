@@ -1,0 +1,21 @@
+{
+  "TaskName": "fatigue",
+  "Manufacturer": "InteraXon",
+  "ManufacturersModelName": "Muse S Athena",
+  "SoftwareVersions": "Mind Monitor (CSV export)",
+  "SamplingFrequency": 257.398185,
+  "PowerLineFrequency": 50,
+  "EEGReference": "Fpz (the headband's reference electrode)",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20 positions TP9, AF7, AF8 and TP10",
+  "CapManufacturer": "InteraXon",
+  "CapManufacturersModelName": "Muse S Athena (dry electrodes)",
+  "EEGChannelCount": 4,
+  "MiscChannelCount": 4,
+  "RecordingType": "continuous",
+  "RecordingDuration": 3420.424,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "SubjectArtefactDescription": "Not filtered. The recordings contain 50 Hz mains interference.",
+  "Description": "Every exported sample, unchanged and in its original order. The headband's nominal rate is 256 Hz; the sampling frequency here is the rate measured for this recording from the phone timestamps. Dropouts longer than 0.1 s are zeros, marked BAD_gap in the .vmrk file. The headband's own blink and jaw-clench detections are marked blink and jaw_clench in the .vmrk file and listed in the events file."
+}
