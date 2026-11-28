@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Ryan Manchester": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34740/kaggle/ds/12882200",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000543",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000543",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "beh",
+    "eeg",
+    "emg",
+    "motion",
+    "nirs"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "19.04 GB (185 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".eeg",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "TKRM-Fatigue is a multimodal wearable dataset of healthy adults (n=22) who completed a cognitive fatigue-induction task (TloadDback), with 5-minute resting recordings before and after the task. It includes EEG, fNIRS optical channels, optical pulse, electrodermal activity, surface EMG, and IMU movement signals. Questionnaires (VAS-F, Stanford Sleepiness Scale, NASA-TLX) and a brief psychomotor vigilance task provide checks on the induced fatigue. Data are organized in BIDS format with protocol-phase labels and quality ratings.",
+  "methods_description": "Each laboratory session included sensor setup, 5 min eye-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-min PVT-B, TloadDback training and calibration, about 16 min of the TloadDback dual-stream task, a second 5 min rest, post-task questionnaires including NASA-TLX, and a second PVT-B. Signals were recorded with a Muse S Athena headband (EEG at 256 Hz, fNIRS, motion) and Shimmer3 GSR+, EMG and IMU units at 512 Hz.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive fatigue"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "electromyography"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
+    },
+    {
+      "term": "psychomotor vigilance task"
+    }
+  ],
+  "source_hash": "21a2d26a21dd66b84a41c71a1cef5ac6c9dc42f5c7f12ace99814956f75a7b94"
+}
