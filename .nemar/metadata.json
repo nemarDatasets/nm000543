@@ -1,9 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
+  "description": "TKRM-Fatigue is a multimodal dataset of wearable physiological recordings, questionnaires, and task performance from 22 healthy adults who completed a cognitive fatigue-induction task (TloadDback). Each session includes 5-minute rest periods before and after the task, so signals can be compared before and after fatigue induction. Recordings include 4-channel EEG, fNIRS optical channels, optical pulse, electrodermal activity, surface EMG, and IMU movement. Subjective fatigue and sleepiness ratings and a brief vigilance task provide checks on the effect of the task.",
+  "methods_description": "Each laboratory session comprised sensor setup, a 5-minute eyes-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-minute PVT-B, TloadDback training and calibration, about 16 minutes of the individually calibrated TloadDback task, a second 5-minute rest, post-task questionnaires (VAS-F, SSS, NASA-TLX) and a second PVT-B. EEG, fNIRS and head motion were recorded with a Muse S Athena headband, and EDA, EMG and IMU signals with Shimmer3 units. Data are organized according to BIDS 1.11.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Ryan Manchester": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive fatigue"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "psychomotor vigilance task"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34740/kaggle/ds/12882200",
@@ -21,10 +51,8 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg",
@@ -32,7 +60,6 @@
     "motion",
     "nirs"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "19.04 GB (185 files)"
   ],
@@ -47,32 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "TKRM-Fatigue is a multimodal wearable dataset of healthy adults (n=22) who completed a cognitive fatigue-induction task (TloadDback), with 5-minute resting recordings before and after the task. It includes EEG, fNIRS optical channels, optical pulse, electrodermal activity, surface EMG, and IMU movement signals. Questionnaires (VAS-F, Stanford Sleepiness Scale, NASA-TLX) and a brief psychomotor vigilance task provide checks on the induced fatigue. Data are organized in BIDS format with protocol-phase labels and quality ratings.",
-  "methods_description": "Each laboratory session included sensor setup, 5 min eye-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-min PVT-B, TloadDback training and calibration, about 16 min of the TloadDback dual-stream task, a second 5 min rest, post-task questionnaires including NASA-TLX, and a second PVT-B. Signals were recorded with a Muse S Athena headband (EEG at 256 Hz, fNIRS, motion) and Shimmer3 GSR+, EMG and IMU units at 512 Hz.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "cognitive fatigue"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "electromyography"
-    },
-    {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
-    },
-    {
-      "term": "psychomotor vigilance task"
-    }
-  ],
-  "source_hash": "21a2d26a21dd66b84a41c71a1cef5ac6c9dc42f5c7f12ace99814956f75a7b94"
+  "source_hash": "966e661acf9121c9fa4f139701cca164da539b13039938f6bc20cb07aabd6b48"
 }
