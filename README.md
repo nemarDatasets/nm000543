@@ -177,3 +177,16 @@ Two things to check before an analysis:
 **Contact:** Ryan Manchester
 
 **Task software:** the study application that ran the questionnaires, the PVT-B, the rests and TloadDback is at https://github.com/RyanJManchester/tkrm-study-application. Its TloadDback task is built on [tloaddback](https://github.com/turtleeverywhere/tloaddback) by turtleeverywhere, which is based on the original implementation by Borragán, Slama and Peigneux (2013).
+
+## Citation and contact
+
+Ryan Manchester. "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset". https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was reviewed by the Human Research Ethics Committee of the University of Waikato (application HREC_#103). Participants gave informed consent, and the data are anonymised. (README.md).
+
+## At a glance
+
+- 22 participant(s); 22 SNIRF recording(s); task(s): fatigue, pvtb, tloaddback; device (sidecar): InteraXon Muse S Athena; sampling 21.453691 Hz (conversion is signal-identical; details in Conversion below).

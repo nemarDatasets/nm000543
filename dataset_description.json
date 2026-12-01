@@ -13,7 +13,7 @@
       "Description": "Scripts that convert the device exports"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The study was reviewed by the Human Research Ethics Committee of the University of Waikato (application HREC_#103). Participants gave informed consent, and the data are anonymised. (README.md)"
   ],
@@ -23,7 +23,7 @@
   "SourceDatasets": [
     {
       "URL": "https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset",
-      "DOI": "doi:10.34740/kaggle/ds/12882200"
+      "DOI": "10.34740/kaggle/ds/12882200"
     }
   ]
 }
