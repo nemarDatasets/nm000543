@@ -13,7 +13,7 @@
       "Description": "Scripts that convert the device exports"
     }
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "The study was reviewed by the Human Research Ethics Committee of the University of Waikato (application HREC_#103). Participants gave informed consent, and the data are anonymised. (README.md)"
   ],
