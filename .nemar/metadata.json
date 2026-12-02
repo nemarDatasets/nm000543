@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
-  "description": "TKRM-Fatigue is a multimodal dataset of wearable physiological recordings, questionnaires, and task performance from 22 healthy adults who completed a cognitive fatigue-induction task (TloadDback). Each session includes 5-minute rest periods before and after the task, so signals can be compared before and after fatigue induction. Recordings include 4-channel EEG, fNIRS optical channels, optical pulse, electrodermal activity, surface EMG, and IMU movement. Subjective fatigue and sleepiness ratings and a brief vigilance task provide checks on the effect of the task.",
-  "methods_description": "Each laboratory session comprised sensor setup, a 5-minute eyes-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-minute PVT-B, TloadDback training and calibration, about 16 minutes of the individually calibrated TloadDback task, a second 5-minute rest, post-task questionnaires (VAS-F, SSS, NASA-TLX) and a second PVT-B. EEG, fNIRS and head motion were recorded with a Muse S Athena headband, and EDA, EMG and IMU signals with Shimmer3 units. Data are organized according to BIDS 1.11.",
+  "description": "TKRM-Fatigue is a multimodal dataset of wearable physiological recordings, questionnaires and task performance from 22 healthy adults who completed an individually calibrated cognitive fatigue-induction task (TloadDback). Each session includes 5-minute rest periods before and after the task, so signals can be compared across fatigue states. Recordings include headband EEG, fNIRS optical channels, skin conductance, surface EMG and movement sensors, together with VAS-F, Stanford Sleepiness Scale, NASA-TLX and PVT-B measures.",
+  "methods_description": "Each laboratory session comprised sensor setup, a 5-minute eyes-closed rest, questionnaires (VAS-F, SSS) and a 3-minute PVT-B, TloadDback training and calibration, about 16 minutes of the TloadDback task, a 5-minute post-task rest, and post-task questionnaires (VAS-F, SSS, NASA-TLX) and PVT-B. Signals were recorded with a Muse S Athena headband (EEG at 256 Hz, fNIRS, head motion) and Shimmer3 GSR+, EMG and IMU units at 512 Hz. Data are organised following BIDS 1.11.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,12 +23,14 @@
       "term": "wearable sensors"
     },
     {
-      "term": "electrodermal activity"
-    },
-    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
     },
     {
       "term": "psychomotor vigilance task"
@@ -74,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "966e661acf9121c9fa4f139701cca164da539b13039938f6bc20cb07aabd6b48"
+  "source_hash": "d2beab59f569482650ccc00ae35b5c60581c15798e810cf877b1b99f445d619c"
 }
