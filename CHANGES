@@ -1,3 +1,9 @@
+1.0.3 2026-12-04
+  - generated factual overview section from dataset metadata.
+  - generated factual conversion section from dataset metadata.
+  - repaired Conversion section pointer in README.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-02
   - Clean README open-license wording and conversion section pointer for publication readiness.
 

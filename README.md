@@ -1,5 +1,8 @@
 # TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset
 
+## What this dataset is
+
+BIDS (raw) fNIRS, EEG dataset: TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset. This deposit contains 22 participant(s); 22 SNIRF recording(s), 22 EEG recording(s); task(s): fatigue, pvtb, tloaddback. Source record: https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset.
 This dataset contains wearable physiological recordings, questionnaires, and task performance from healthy adults who completed a cognitive fatigue-induction task (TloadDback). Each session has a 5-minute rest before the task and a 5-minute rest after it, so the same signals can be compared before and after fatigue was induced. The task's effect was checked with subjective fatigue and sleepiness ratings and a brief vigilance test.
 
 The dataset follows the Brain Imaging Data Structure (BIDS, version 1.11), with one documented departure (see [Departures from BIDS](#departures-from-bids)).
@@ -15,7 +18,7 @@ The dataset follows the Brain Imaging Data Structure (BIDS, version 1.11), with 
 | **Labels** | Protocol phase (pre-task rest, task, post-task rest), in each participant's events file |
 | **Quality** | Every recording in every phase is rated good, usable, or poor in the accompanying thesis |
 | **Licence** | Creative Commons Attribution 4.0 International (CC BY 4.0) |
-| **Version** | 1.0.0 (see `CHANGES`) |
+| **Version** | Kaggle Version 6 (Update 2026-11-05; upstream BIDS 1.0.0; see `CHANGES`) |
 
 ## Contents
 
@@ -148,7 +151,7 @@ raw = mne.io.read_raw_brainvision("sub-P01/eeg/sub-P01_task-fatigue_eeg.vhdr", p
 events = pd.read_csv("sub-P01/sub-P01_task-fatigue_events.tsv", sep="	")
 
 rest = events[events["trial_type"] == "rest_pre"].iloc[0]
-pre_task_rest = raw.copy().crop(rest["onset"], rest["onset"] + rest["duration"])
+pre_task_rest = raw.copy.crop(rest["onset"], rest["onset"] + rest["duration"])
 ```
 
 Use `mne.io.read_raw_snirf` for `nirs/` and `mne.io.read_raw_bdf` for `emg/`. The motion and skin conductance tables have no header row, so their columns are listed in the JSON file beside them.
@@ -162,9 +165,11 @@ Two things to check before an analysis:
 
 **How to cite:** if you use this dataset, please cite both the dataset and the thesis that describes it, and give the version you used.
 
-> Manchester, R. (2026). *TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset* (Version 1.0.0) [Data set]. Kaggle. https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset
+> Manchester, R. (2026). *TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset* (Version 1.0.0 [Kaggle Version 6, Update 2026-11-05]) [Data set]. Kaggle. https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset (DOI: https://doi.org/10.34740/kaggle/ds/12882200)
 
 > Manchester, R. (2026). *Measuring Cognitive Fatigue with Multimodal Wearables* [Master's thesis, University of Waikato].
+
+**Source attribution and mirrored revision:** The upstream Kaggle dataset page's suggested citation (above) and MSc thesis credit Ryan Manchester (`creatorName` on Kaggle), while the Kaggle host account is Jemma König (`jemmaknig`) and the registered DataCite DOI `10.34740/kaggle/ds/12882200` lists four creators: Jemma König, Ryan Manchester, Mitchell Head, and Mahonri Owen. Both credits are preserved here. This deposit mirrors **Kaggle Version 6** (`Update 2026-11-05`, `lastUpdated: 2026-11-05T10:07:01Z`; retrieved `2026-11-27T17:51:46Z`, 5,226,690,497 bytes compressed, unpacked upstream directory `tkrm-fatigue-dataset_2026-11-02`, whose upstream `dataset_description.json` carried internal BIDS `Version: 1.0.0`).
 
 **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0). You may share and adapt the data for any purpose, provided you give appropriate credit, as set out in the `LICENSE` file.
 
@@ -180,7 +185,7 @@ Two things to check before an analysis:
 
 ## Citation and contact
 
-Ryan Manchester. "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset". https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset. This deposit is a signal-identical BIDS conversion of that release.
+Ryan Manchester (suggested citation) / Jemma König, Ryan Manchester, Mitchell Head, Mahonri Owen (DataCite DOI 10.34740/kaggle/ds/12882200). "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset" (Kaggle Version 6, Update 2026-11-05; https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset). This deposit is a signal-identical BIDS conversion of that release with the documented header/scan sanitization.
 
 ## Licence and ethics status (2026-12-02)
 
@@ -190,3 +195,7 @@ Ryan Manchester. "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset". https://w
 ## At a glance
 
 - 22 participant(s); 22 SNIRF recording(s); task(s): fatigue, pvtb, tloaddback; device (sidecar): InteraXon Muse S Athena; sampling 21.453691 Hz (signal-identical BIDS conversion).
+
+## Conversion
+
+Converted to SNIRF (`.snirf`), BIDS EEG (`DatasetType`: `raw`) using dataset_build without altering the underlying signal values. Sidecar sampling frequency: 21.453691 Hz.

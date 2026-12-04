@@ -6,14 +6,14 @@
   "Authors": [
     "Ryan Manchester"
   ],
-  "HowToAcknowledge": "Cite the dataset and the thesis, and give the version used. Manchester, R. (2026). TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset (Version 1.0.0) [Data set]. Kaggle. https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset. Manchester, R. (2026). Measuring Cognitive Fatigue with Multimodal Wearables [Master's thesis, University of Waikato]. Do not attempt to identify any participant.",
+  "HowToAcknowledge": "Preserve the source suggested citation: Manchester, R. (2026). TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset (Kaggle Version 6, Update 2026-11-05; upstream BIDS Version 1.0.0) [Data set]. Kaggle. https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset (registered DataCite DOI: 10.34740/kaggle/ds/12882200; DataCite creators: Jemma König, Ryan Manchester, Mitchell Head, Mahonri Owen). Also cite: Manchester, R. (2026). Measuring Cognitive Fatigue with Multimodal Wearables [Master's thesis, University of Waikato]. Do not attempt to identify any participant.",
   "GeneratedBy": [
     {
       "Name": "dataset_build",
       "Description": "Scripts that convert the device exports"
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "The study was reviewed by the Human Research Ethics Committee of the University of Waikato (application HREC_#103). Participants gave informed consent, and the data are anonymised. (README.md)"
   ],
@@ -23,7 +23,9 @@
   "SourceDatasets": [
     {
       "URL": "https://www.kaggle.com/datasets/jemmaknig/tkrm-fatigue-multimodal-cognitive-fatigue-dataset",
-      "DOI": "10.34740/kaggle/ds/12882200"
+      "DOI": "10.34740/kaggle/ds/12882200",
+      "Version": "Kaggle version 6 (Update 2026-11-05, 2026-11-05T10:07:01Z; archive tkrm-fatigue-dataset_2026-11-02; upstream BIDS Version 1.0.0)"
     }
-  ]
+  ],
+  "Acknowledgements": "Source attribution reconciliation: The dataset's suggested citation and associated Master's thesis credit primary creator Ryan Manchester (Kaggle creatorName: Ryan Manchester), whereas the Kaggle dataset host is Jemma König (ownerRef: jemmaknig) and the registered DataCite DOI 10.34740/kaggle/ds/12882200 lists four creators: Jemma König, Ryan Manchester, Mitchell Head, and Mahonri Owen. Exact source release mirrored: Kaggle version 6 ('Update 2026-11-05', lastUpdated 2026-11-05T10:07:01.387Z; downloaded 2026-11-27T17:51:46Z, 5,226,690,497 compressed bytes, unpacked archive folder tkrm-fatigue-dataset_2026-11-02, upstream BIDS Version 1.0.0)."
 }
