@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
-  "description": "TKRM-Fatigue is a multimodal dataset of wearable physiological recordings, questionnaires and task performance from 22 healthy adults who completed an individually calibrated cognitive fatigue-induction task (TloadDback). Each session includes 5-minute rest periods before and after the task, so signals can be compared across fatigue states. Recordings include headband EEG, fNIRS optical channels, skin conductance, surface EMG and movement sensors, together with VAS-F, Stanford Sleepiness Scale, NASA-TLX and PVT-B measures.",
-  "methods_description": "Each laboratory session comprised sensor setup, a 5-minute eyes-closed rest, questionnaires (VAS-F, SSS) and a 3-minute PVT-B, TloadDback training and calibration, about 16 minutes of the TloadDback task, a 5-minute post-task rest, and post-task questionnaires (VAS-F, SSS, NASA-TLX) and PVT-B. Signals were recorded with a Muse S Athena headband (EEG at 256 Hz, fNIRS, head motion) and Shimmer3 GSR+, EMG and IMU units at 512 Hz. Data are organised following BIDS 1.11.",
+  "description": "TKRM-Fatigue is a multimodal wearable dataset of 22 healthy adults who completed a cognitive fatigue-induction task (TloadDback), with 5-minute rest periods recorded before and after the task. It contains headband EEG and fNIRS, skin conductance, surface EMG, and movement (IMU) signals, along with VAS-F, Stanford Sleepiness Scale and NASA-TLX questionnaires and PVT-B vigilance performance. Protocol-phase labels and recording quality ratings support comparison of physiological signals before and after fatigue induction.",
+  "methods_description": "Each laboratory session included sensor setup, a 5-minute eyes-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-minute PVT-B, TloadDback practice and individual calibration, about 16 minutes of the TloadDback task, a post-task rest, post-task questionnaires including NASA-TLX, and a second PVT-B. EEG (4 channels, nominal 256 Hz) and fNIRS optical channels (nominal about 21 Hz) were recorded with a Muse S Athena headband. EDA, EMG and IMU were recorded with Shimmer3 units at a nominal 512 Hz; the delivered rate was about 95 to 99% of nominal because of occasional dropped samples.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,6 +34,38 @@
     },
     {
       "term": "psychomotor vigilance task"
+    },
+    {
+      "term": "Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
+    },
+    {
+      "term": "Mental Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000079605"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "TloadDback"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "inertial measurement unit"
+    },
+    {
+      "term": "Muse S Athena headband"
     }
   ],
   "related_identifiers": [
@@ -76,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d2beab59f569482650ccc00ae35b5c60581c15798e810cf877b1b99f445d619c"
+  "source_hash": "989abbaede7c8818d8f457b4498cd8bcdbe329bfe39fec6b8f2192c6bdeeabe8"
 }
