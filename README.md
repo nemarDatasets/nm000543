@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000543-blue)](https://doi.org/10.82901/nemar.nm000543)
+
 # TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset
 
 ## What this dataset is
