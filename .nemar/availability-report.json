@@ -1,0 +1,15 @@
+{
+  "dataset_id": "nm000543",
+  "version": "1.0.3",
+  "generated_at": "2026-12-04T03:00:26.323Z",
+  "source": null,
+  "complete": true,
+  "completeness": {
+    "files_present": 184,
+    "files_declared": 184,
+    "bytes_present": 20447250587,
+    "bytes_declared": 21678087529,
+    "pct_bytes": 0.9432220697350059
+  },
+  "missing": []
+}
