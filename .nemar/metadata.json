@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "TKRM-Fatigue: Multimodal Cognitive Fatigue Dataset",
-  "description": "TKRM-Fatigue is a multimodal wearable dataset of 22 healthy adults who completed a cognitive fatigue-induction task (TloadDback), with 5-minute rest periods recorded before and after the task. It contains headband EEG and fNIRS, skin conductance, surface EMG, and movement (IMU) signals, along with VAS-F, Stanford Sleepiness Scale and NASA-TLX questionnaires and PVT-B vigilance performance. Protocol-phase labels and recording quality ratings support comparison of physiological signals before and after fatigue induction.",
-  "methods_description": "Each laboratory session included sensor setup, a 5-minute eyes-closed rest, VAS-F and Stanford Sleepiness Scale ratings, a 3-minute PVT-B, TloadDback practice and individual calibration, about 16 minutes of the TloadDback task, a post-task rest, post-task questionnaires including NASA-TLX, and a second PVT-B. EEG (4 channels, nominal 256 Hz) and fNIRS optical channels (nominal about 21 Hz) were recorded with a Muse S Athena headband. EDA, EMG and IMU were recorded with Shimmer3 units at a nominal 512 Hz; the delivered rate was about 95 to 99% of nominal because of occasional dropped samples.",
+  "description": "TKRM-Fatigue is a multimodal wearable dataset from 22 healthy adults who completed a cognitive fatigue-induction task (TloadDback) in a single laboratory session. Recordings include 4-channel EEG and fNIRS optical channels from a Muse S Athena headband, along with skin conductance, surface EMG and movement data from Shimmer sensors. Five-minute rest periods before and after the task, together with questionnaires (VAS-F, Stanford Sleepiness Scale, NASA-TLX) and a brief psychomotor vigilance test, allow pre- and post-fatigue comparisons.",
+  "methods_description": "Each session comprised sensor fitting, a 5-minute eyes-closed rest, fatigue and sleepiness questionnaires, a 3-minute PVT-B, TloadDback practice and calibration, about 16 minutes of TloadDback, a 5-minute post-task rest, and then repeated questionnaires, NASA-TLX and PVT-B. EEG (256 Hz) and fNIRS (about 21 Hz) were recorded with a Muse S Athena headband via Mind Monitor. EDA, EMG and IMU (512 Hz) were recorded with Shimmer3 units on the foot, shoulder and ankle.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,55 +17,31 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "cognitive fatigue"
+    },
+    {
+      "term": "mental fatigue"
     },
     {
       "term": "wearable sensors"
     },
     {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
-    },
-    {
-      "term": "psychomotor vigilance task"
-    },
-    {
-      "term": "Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005221"
-    },
-    {
-      "term": "Mental Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000079605"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "TloadDback"
-    },
-    {
       "term": "electrodermal activity"
     },
     {
-      "term": "inertial measurement unit"
+      "term": "electromyography"
     },
     {
-      "term": "Muse S Athena headband"
+      "term": "IMU"
+    },
+    {
+      "term": "psychomotor vigilance"
+    },
+    {
+      "term": "TloadDback"
     }
   ],
   "related_identifiers": [
@@ -108,5 +84,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "989abbaede7c8818d8f457b4498cd8bcdbe329bfe39fec6b8f2192c6bdeeabe8"
+  "source_hash": "90bda1aa96d3e8edbf51fa5ec7830a4c18a4ce8ddf7e09438e42e608f254ad2e"
 }
