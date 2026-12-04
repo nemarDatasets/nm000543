@@ -27,5 +27,6 @@
       "Version": "Kaggle version 6 (Update 2026-11-05, 2026-11-05T10:07:01Z; archive tkrm-fatigue-dataset_2026-11-02; upstream BIDS Version 1.0.0)"
     }
   ],
-  "Acknowledgements": "Source attribution reconciliation: The dataset's suggested citation and associated Master's thesis credit primary creator Ryan Manchester (Kaggle creatorName: Ryan Manchester), whereas the Kaggle dataset host is Jemma König (ownerRef: jemmaknig) and the registered DataCite DOI 10.34740/kaggle/ds/12882200 lists four creators: Jemma König, Ryan Manchester, Mitchell Head, and Mahonri Owen. Exact source release mirrored: Kaggle version 6 ('Update 2026-11-05', lastUpdated 2026-11-05T10:07:01.387Z; downloaded 2026-11-27T17:51:46Z, 5,226,690,497 compressed bytes, unpacked archive folder tkrm-fatigue-dataset_2026-11-02, upstream BIDS Version 1.0.0)."
+  "Acknowledgements": "Source attribution reconciliation: The dataset's suggested citation and associated Master's thesis credit primary creator Ryan Manchester (Kaggle creatorName: Ryan Manchester), whereas the Kaggle dataset host is Jemma König (ownerRef: jemmaknig) and the registered DataCite DOI 10.34740/kaggle/ds/12882200 lists four creators: Jemma König, Ryan Manchester, Mitchell Head, and Mahonri Owen. Exact source release mirrored: Kaggle version 6 ('Update 2026-11-05', lastUpdated 2026-11-05T10:07:01.387Z; downloaded 2026-11-27T17:51:46Z, 5,226,690,497 compressed bytes, unpacked archive folder tkrm-fatigue-dataset_2026-11-02, upstream BIDS Version 1.0.0).",
+  "DatasetDOI": "10.82901/nemar.nm000543"
 }
